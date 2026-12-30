@@ -2,10 +2,9 @@
 
 My learning journey through [The Odin Project](https://www.theodinproject.com/) — Full Stack JavaScript path.
 
-**Started:** 2026
-**Goal:** Full Stack Developer with international job opportunities
-**Pace:** ~15h/week (3h × 5 nights)
-
+- **Started:** 2026
+- **Goal:** Full Stack Developer with international job opportunities
+- **Pace:** ~15h/week (3h × 5 nights)
 ## 📊 Progress
 
 ### Foundations — HTML & CSS
@@ -42,7 +41,7 @@ My learning journey through [The Odin Project](https://www.theodinproject.com/) 
 ## 🗂️ Projects
 | Project | Status | Link |
 |---------|--------|------|
-| Recipes | ✅ | - |
+| Recipes | ✅ | [odin-recipes](https://github.com/evertonricardo036/odin-recipes) |
 | Landing Page | ⏳ | - |
 | Rock Paper Scissors | ⏳ | - |
 | Etch-a-Sketch | ⏳ | - |
